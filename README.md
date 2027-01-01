@@ -20,23 +20,23 @@ NovaWall customizes LiveShell by ZiZc3 (AZIZ) to bring animated video wallpapers
 
 ## Compatibility
 
-Target platform: PS5. Firmware compatibility, including newer releases, has not yet been verified on hardware for NovaWall.
+Target platform: PS5. The creator reports successful testing on firmware 14.42. Other firmware versions have not been verified.
 
 ## Installation
 
-These steps follow LiveShell and still need validation for NovaWall. A PS5 capable of running ELF payloads and a payload loader are required.
+These steps follow LiveShell. A PS5 capable of running ELF payloads and a payload loader are required.
 
 1. Optional: copy your own MP4 files to /data/LiveShell/video or a liveshell folder on a USB drive.
 2. Load the preview `NovaWall-v2.1.0.elf` through your payload loader.
 3. Open NovaWall from Media and use Discover to browse and download wallpapers directly. Manual MP4 transfer is optional.
 
-LiveShell supports H.264 or HEVC 8-bit video up to 4K, with or without sound. NovaWall playback still needs hardware verification.
+LiveShell supports H.264 or HEVC 8-bit video up to 4K, with or without sound.
 
 ## Releases and catalog
 
-No NovaWall release has been published yet. The PLDMGR catalog requires a release asset, corresponding source and build instructions, and verified links before publication.
+No NovaWall release has been published yet.
 
-The repository includes `NovaWall-v2.1.0.elf` as a preview build. It has not been verified on PS5 hardware, and the exact correspondence between the staged source and ELF has not been independently verified. Some internal source filenames retain `liveshell_` because the build references them.
+The repository includes `NovaWall-v2.1.0.elf` as a preview build. The creator reports NovaWall working on PS5 firmware 14.42, and the exact correspondence between the staged source and ELF has not been independently verified. Some internal source filenames retain `liveshell_` because the build references them.
 
 ## Credits and license
 
