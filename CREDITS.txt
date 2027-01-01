@@ -1,0 +1,6 @@
+NovaWall
+Created by klykla
+
+Based on LiveShell Engine 1.7.0 by AZiZ (ZiZc3).
+https://github.com/ZiZc3/LiveShell
+GPL-3.0. See LiveShell/LICENSE for the license.
