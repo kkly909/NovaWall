@@ -10,7 +10,7 @@
 
 ## About
 
-NovaWall customizes LiveShell by ZiZc3 (AZIZ) to bring animated video wallpapers to the PS5 home screen, with an experimental option to choose a different video for each game or app.
+NovaWall customizes LiveShell to bring animated video wallpapers to the PS5 home screen, with an experimental option to choose a different video for each game or app.
 
 ## Discover preview
 
