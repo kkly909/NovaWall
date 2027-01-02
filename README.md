@@ -30,17 +30,18 @@ Target platform: PS5. The creator reports successful testing on firmware 14.42. 
 
 These steps follow LiveShell. A PS5 capable of running ELF payloads and a payload loader are required.
 
-1. Optional: copy your own MP4 files to /data/LiveShell/video or a liveshell folder on a USB drive.
-2. Load the preview `NovaWall-v2.1.0.elf` through your payload loader.
-3. Open NovaWall from Media and use Discover to browse and download wallpapers directly. Manual MP4 transfer is optional.
+1. Download `NovaWall-v2.1.0.elf` from the [v2.1.0 release](https://github.com/kkly909/NovaWall/releases/tag/v2.1.0).
+2. Load the ELF through your payload loader.
+3. Open NovaWall from Media and use Discover to browse and download wallpapers.
+4. Optional: copy your own MP4 files to `/data/LiveShell/video` or a `liveshell` folder on a USB drive.
 
 LiveShell supports H.264 or HEVC 8-bit video up to 4K, with or without sound.
 
-## Releases and catalog
+## Release and catalog
 
-No NovaWall release has been published yet.
+[NovaWall v2.1.0](https://github.com/kkly909/NovaWall/releases/tag/v2.1.0) is available. Its assets include the ELF, a SHA-256 checksum, `payloads.json`, `icons.json`, and source archives.
 
-The repository includes `NovaWall-v2.1.0.elf` as a preview build. The creator reports NovaWall working on PS5 firmware 14.42, and the exact correspondence between the staged source and ELF has not been independently verified. Some internal source filenames retain `liveshell_` because the build references them.
+The correspondence between the published source and ELF has not been independently verified. Some internal source filenames retain `liveshell_` because the build references them.
 
 ## Credits and license
 
